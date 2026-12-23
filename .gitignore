@@ -1,0 +1,13 @@
+obj/
+backup/
+*.bin
+*.img
+*.elf
+*.map
+*.log
+*.zip
+*.tar.gz
+.build-ok
+chiclama
+venv/
+__pycache__/
